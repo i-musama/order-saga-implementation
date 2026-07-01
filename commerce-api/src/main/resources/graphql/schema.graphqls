@@ -1,0 +1,18 @@
+type Purchase {
+    id: ID!
+    customerId: ID!
+    status: String!
+    totalAmount: Float!
+    currentStep: String!
+    items: [PurchaseItem!]!
+}
+
+type PurchaseItem {
+    productId: ID!
+    quantity: Int!
+    unitPrice: Float!
+}
+
+type Query {
+    purchase(id: ID!): Purchase
+}
