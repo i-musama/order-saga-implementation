@@ -22,7 +22,7 @@ Three deployable services coordinate an order workflow through a **Kafka-based S
 | Concise, clean code | Done | Shared `saga-contracts` module, focused service boundaries |
 | Caching (Redis) | Done | `@Cacheable` purchase reads in `commerce-api` |
 | Resiliency via Resilience4j (R4J) | Done | Circuit breaker + retry on warehouse gateway and payment gateway simulations |
-| Public GitHub repo | **Pending** | Local project ready; publish when approved |
+| Public GitHub repo | **Pending** | https://github.com/i-musama/order-saga-implementation |
 
 ---
 
